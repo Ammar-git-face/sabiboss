@@ -1,73 +1,71 @@
-# Welcome to your Lovable project
+# SabiBoss
 
-## Project info
+SabiBoss is a business-management web app designed to help small business owners keep track of day-to-day operations from one place.
 
-**URL**: https://lovable.dev/projects/a4366efa-1277-44be-8a93-1739cba68c07
+It focuses on practical tools for small businesses such as shops, food vendors, tailors and other independent operators.
 
-## How can I edit this code?
+## What it includes
 
-There are several ways of editing your application.
+- **Business dashboard** — a snapshot of sales, expenses, customers, loans and stock levels.
+- **Sales tracking** — record sales, quantities, prices and optional customer details.
+- **Expense tracking** — record business spending and review expense totals.
+- **Inventory** — keep product quantities and reorder levels organised.
+- **Customer records** — maintain customer information.
+- **Loans and wallet views** — track loan information and view wallet-related activity.
+- **Voice notes** — attach a voice recording while recording a sale.
+- **Language support and engagement features** — language context, business tips and gamification components.
 
-**Use Lovable**
+## Tech stack
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a4366efa-1277-44be-8a93-1739cba68c07) and start prompting.
+- React 18 + TypeScript
+- Vite
+- Tailwind CSS
+- Supabase (JavaScript client, authentication and data integration)
+- React Router
+- TanStack Query
+- Recharts
+- shadcn/ui and Radix UI
 
-Changes made via Lovable will be committed automatically to this repo.
+## Run locally
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+git clone https://github.com/Ammar-git-face/sabiboss.git
+cd sabiboss
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The development server URL is printed by Vite in the terminal.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Environment variables
 
-**Use GitHub Codespaces**
+Create a local `.env` file in the project root. The Supabase client reads:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```env
+VITE_SUPABASE_URL=
+VITE_SUPABASE_PUBLISHABLE_KEY=
+```
 
-## What technologies are used for this project?
+Use the values from your own Supabase project. Do not commit real credentials or private keys. Configure Supabase Row Level Security policies before using real business data.
 
-This project is built with:
+## Useful scripts
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the local development server |
+| `npm run build` | Create a production build |
+| `npm run lint` | Run ESLint |
+| `npm run preview` | Preview the production build locally |
 
-## How can I deploy this project?
+## Project status
 
-Simply open [Lovable](https://lovable.dev/projects/a4366efa-1277-44be-8a93-1739cba68c07) and click on Share -> Publish.
+SabiBoss is an evolving project. Review the current implementation and configure the required Supabase services before deploying it for real business use.
 
-## Can I connect a custom domain to my Lovable project?
+## Links
 
-Yes, you can!
+- [Live application](https://sabi-vercel.app)
+- [Source code](https://github.com/Ammar-git-face/sabiboss)
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## Security note
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+A root-level `.env` file is currently tracked in this repository. Remove it from version control, add it to `.gitignore`, and rotate any credentials that were stored in it. Removing a file in a new commit does not erase it from Git history.
